@@ -1,0 +1,73 @@
+================================================================================
+Healthcare AI Gap Finder - Complete File Paths
+================================================================================
+
+BASE DIRECTORY:
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/
+
+================================================================================
+DASHBOARD APPLICATION
+================================================================================
+
+MAIN APPLICATION:
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/app.py
+
+CONFIGURATION:
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/requirements.txt
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/.streamlit/config.toml
+
+================================================================================
+COMPONENTS
+================================================================================
+
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/components/__init__.py
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/components/metrics.py
+
+================================================================================
+PAGE MODULES
+================================================================================
+
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/pages/__init__.py
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/pages/gap_map.py
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/pages/explorer.py
+
+================================================================================
+DOCUMENTATION
+================================================================================
+
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/README.md
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/QUICKSTART.md
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/FILE_STRUCTURE.md
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard/MANIFEST.txt
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/DASHBOARD_CREATION_SUMMARY.txt
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/CODE_SUMMARY.md
+/sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/FILE_PATHS.txt (this file)
+
+================================================================================
+HOW TO RUN
+================================================================================
+
+1. Navigate to dashboard:
+   cd /sessions/vigilant-happy-tesla/mnt/outputs/healthcare-ai-gap-finder/dashboard
+
+2. Install dependencies:
+   pip install -r requirements.txt
+
+3. Run the application:
+   streamlit run app.py
+
+4. Open browser:
+   http://localhost:8501
+
+================================================================================
+QUICK REFERENCE
+================================================================================
+
+Main App:     app.py
+Pages:        pages/gap_map.py, pages/explorer.py
+Components:   components/metrics.py
+Config:       .streamlit/config.toml
+Dependencies: requirements.txt
+Documentation: README.md, QUICKSTART.md, FILE_STRUCTURE.md
+
+================================================================================
