@@ -202,3 +202,8 @@ Built with publicly available data from HRSA, CMS, the Census Bureau, and USDA. 
 ---
 
 *"136 hospitals closed. Millions underserved. AI can help — but only if we know where to look."*
+
+![ai_advisor](https://github.com/user-attachments/assets/eaa53313-e655-4487-bbb5-faf170125768)
+![county_explorer](https://github.com/user-attachments/assets/e83079ec-6ba4-4723-874b-25dd78e4f819)
+![gap_map](https://github.com/user-attachments/assets/c4d1e102-dccc-49d0-bca9-cb0ab34ef29a)
+
